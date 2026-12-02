@@ -1,79 +1,32 @@
-# AI-Powered B2B Lead Generation System
+# Leadmorrow
 
-Complete automated lead generation system using n8n, PostgreSQL, AI agents (Groq), and multi-channel outreach.
+Leadmorrow is an AI-powered lead-generation platform and my final-year project, developed with my project team. It covers the lead-generation cycle from prospect scraping and enrichment through outreach and follow-ups.
 
-## 🎯 System Overview
+The project includes a React dashboard for reviewing leads and managing n8n campaigns. The outreach workflow is designed for WhatsApp, LinkedIn, Gmail, and Facebook Messenger.
 
-- **Scraping:** Google Maps, Yellow Pages US
-- **Enrichment:** 3-stage AI pipeline (Groq/Llama 3.3)
-- **Outreach:** Email, LinkedIn, SMS, WhatsApp
-- **Intelligence:** Reply detection, AI qualification, automated follow-ups
+- Live website: https://leadmorrow.tech
+- Repository: https://github.com/Fahad13-jpg/lead-gen-system
+- Stack listed in my CV: Python, React, n8n, Apify, PostgreSQL, LLM APIs, Docker, Hostinger
 
-## 📊 Workflows
+## Clone
 
-1. **Workflow 1:** Connect Apify Account
-2. **Workflow 2:** Scraping Orchestrator
-3. **Workflow 3:** Google Maps Scraper
-4. **Workflow 3B:** Yellow Pages US Scraper
-5. **Workflow 4:** Data Cleaning & Validation
-6. **Workflow 6A:** Basic Enrichment
-7. **Workflow 6B:** AI Deep Research (with LinkedIn via web search)
-8. **Workflow 6C:** Multi-Channel Outreach Strategy
-9. **Workflow 7A:** Email Outreach Executor
-10. **Workflow 7B:** LinkedIn Outreach Helper
-11. **Workflow 7C:** SMS Outreach Executor
-12. **Workflow 7D:** WhatsApp Outreach Executor
-13. **Workflow 8:** Automated Follow-Up Manager
-14. **Workflow 10:** Reply Detection & AI Qualification
-
-## 🚀 Quick Start
-
-### Prerequisites
-- Docker & Docker Compose
-- API Keys: Apify, Groq, Serper, Twilio
-
-### Setup
-
-1. Clone repository:
-```bash
-git clone https://github.com/YOUR_USERNAME/lead-gen-system.git
+~~~bash
+git clone https://github.com/Fahad13-jpg/lead-gen-system.git
 cd lead-gen-system
-```
+~~~
 
-2. Copy environment template:
-```bash
-cp .env.example .env
-```
+## My role
 
-3. Edit `.env` and add your API keys
+My friend and I co-developed Leadmorrow with equal contributions across the final-year project.
 
-4. Start services:
-```bash
-docker-compose up -d
-```
+## Repository layout
 
-5. Import workflows:
-   - Access n8n: http://localhost:5678
-   - Import each workflow from `/workflows` folder
+The repository contains the dashboard, database, deployment files, documentation, scripts, tests, and n8n workflow exports.
 
-6. Initialize database:
-```bash
-docker exec -it postgres_db psql -U n8n_user -d lead_db -f /database/schema.sql
-```
+## Setup
 
-## 📚 Documentation
+TODO: Verify safe local setup instructions against the current Compose files before publishing run commands.
 
-See `/documentation` folder for:
-- System architecture
-- Database schema
-- API documentation
-- Testing guide
+## Configuration
 
-## 👥 Team
-
-- Muhammad Fahad
-- Shahan Waheed
-
-## 📝 License
-
-MIT
+TODO: Confirm the required environment-variable names from the current .env.example and document which integrations are optional.
